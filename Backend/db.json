@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "alice",
+      "email": "alice@example.com",
+      "avatar": "https://i.pravatar.cc/150?u=alice",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "username": "bob",
+      "email": "bob@example.com",
+      "avatar": "https://i.pravatar.cc/150?u=bob",
+      "createdAt": "2024-03-10"
+    }
+  ],
+  "books": [
+    {
+      "id": "2",
+      "title": "Dune",
+      "description": "L'épopée de science-fiction de Frank Herbert",
+      "resume": "Sur la planète désertique Arrakis, Paul Atréides affronte son destin...",
+      "coverImage": "https://covers.openlibrary.org/b/id/6708186-L.jpg",
+      "author": "Frank Herbert",
+      "createdAt": "2024-06-05"
+    },
+    {
+      "title": "mo",
+      "author": "sdsqdsq",
+      "description": "zzz",
+      "resume": "dds",
+      "coverImage": "https://i.pinimg.com/736x/a7/ce/19/a7ce1991ddbd4095acfb9eb5b81ecbeb.jpg",
+      "createdAt": "2026-06-22",
+      "id": "aDlmwhs1MHA"
+    }
+  ],
+  "user_books": [
+    {
+      "id": "2",
+      "userId": 1,
+      "bookId": 2,
+      "status": "to_read",
+      "addedAt": "2024-06-12"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
